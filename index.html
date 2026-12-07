@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>가치부업 팀 소개</title>
+<meta name="description" content="한 명의 멘토가 아닌 전문 마케팅팀. 파이업 · 띄부띄부 · 릴픽스, 시작부터 고객 확보까지 가치부업 팀이 함께 실행합니다.">
+<meta property="og:type" content="website"><meta property="og:title" content="가치부업 | 한 명의 멘토가 아닌 전문 마케팅팀"><meta property="og:description" content="파이업 · 띄부띄부 · 릴픽스, 시작부터 고객 확보까지 가치부업 팀이 함께 실행합니다."><meta property="og:image" content="https://namkitae.github.io/og.jpg"><meta property="og:url" content="https://namkitae.github.io/"><meta name="twitter:card" content="summary_large_image">
+
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 /* VOICE: 담백하고 자신감 있는 앱 회사 톤, 한 문장씩 크게, 숫자는 근거와 함께
@@ -80,6 +83,39 @@ body{padding-bottom:104px}
   <div class="links"><a href="#team">팀 소개</a><a href="#pieup">파이업</a><a href="#ddbu">띄부띄부</a><a href="#reelfix">릴픽스</a><a href="#bundle">통합 패키지</a><a href="#refer">소개 수익</a><a href="#faq">FAQ</a></div>
   <button class="kakao-normal-btn kakao-cta navk" disabled=""><svg class="kicon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#191919"></circle><path d="M12 7C9.23858 7 7 8.73519 7 10.8846C7 12.2869 8.01088 13.4737 9.52022 14.0343L9.05493 15.7844C9.01673 15.9215 9.15429 16.0373 9.27918 15.9666L11.3804 14.6797C11.5774 14.7066 11.7823 14.7216 12 14.7216C14.7614 14.7216 17 12.986 17 10.8366C17 8.68718 14.7614 7 12 7Z" fill="#FEE500"></path></svg><span class="kakao-btn-text">카톡으로 신청하기</span></button>
 </div></nav>
+<style>
+/* hero: 텍스트·폰 겹침 방지 */
+.hero2 .grid2>div:first-child{position:relative;z-index:3}
+.hero2 .stage{overflow:visible;min-width:0}
+.hero2 .ph{width:clamp(120px,10.5vw,190px)!important}
+.hero2 .ph:nth-child(2){transform:translateY(-16px) scale(1.06)}
+.hero2 .ph:nth-child(1),.hero2 .ph:nth-child(3){transform:translateY(30px)}
+@media(max-width:1180px){.hero2 .grid2{grid-template-columns:1fr}.hero2 .stage{height:auto;padding:30px 0 10px}.hero2 .ph{width:clamp(130px,22vw,200px)!important}}
+@media(max-width:600px){
+  .hero2{padding-top:118px}
+  .hero2 .stage{display:flex!important;justify-content:center;align-items:flex-end;gap:8px;padding:24px 0 0;height:auto}
+  .hero2 .ph,.hero2 .ph:nth-child(1),.hero2 .ph:nth-child(2),.hero2 .ph:nth-child(3){display:block!important;width:calc((100vw - 64px)/3)!important;animation:none;border-width:4px;border-radius:18px}
+  .hero2 .ph:nth-child(2){transform:translateY(-10px)!important}
+  .hero2 .ph:nth-child(1),.hero2 .ph:nth-child(3){transform:none!important}
+  .show{justify-content:center}.show figure{margin:0 auto!important}
+  .media figure{width:100%}.media .fr{margin:0 auto;max-width:100%}
+}
+#top .stage{inset:auto!important}
+.show figure{display:flex;flex-direction:column;align-items:center}
+@media(max-width:600px){#top .stage{gap:8px!important;justify-content:center!important;padding-top:24px}#top .ph{width:calc((100vw - 64px)/3)!important}}
+@media(max-width:900px){.ptabs{display:none!important}}
+/* 모바일 카테고리 바 */
+.mcat{display:none}
+@media(max-width:900px){
+  .mcat{display:flex;position:fixed;top:60px;left:0;right:0;z-index:49;gap:6px;overflow-x:auto;padding:8px 14px;background:rgba(25,31,40,.94);-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .mcat::-webkit-scrollbar{display:none}
+  .mcat a{flex:none;color:#d1d6db;text-decoration:none;font-size:14px;font-weight:600;padding:8px 13px;border-radius:999px;background:rgba(255,255,255,.08);min-height:36px;display:flex;align-items:center}
+  .mcat a.on{background:#fff;color:#191f28}
+  .phead{padding-top:150px}
+  html,#gb{scroll-padding-top:120px}
+}
+</style>
+<nav class="mcat" id="mcat" aria-label="카테고리"><a href="#home">홈</a><a href="#team">팀 소개</a><a href="#pieup">파이업</a><a href="#ddbu">띄부띄부</a><a href="#reelfix">릴픽스</a><a href="#bundle">통합 패키지</a><a href="#refer">소개 수익</a><a href="#faq">FAQ</a></nav>
 <div class="dots" id="dots" aria-hidden="true"></div>
 
 <style>
@@ -954,7 +990,7 @@ document.querySelectorAll('#tiers button').forEach(b=>b.addEventListener('click'
     if(sub){const d=P[h];document.getElementById('peye').textContent=d[0];document.getElementById('pcrumb').textContent=d[1];document.getElementById('ptitle').textContent=d[2];document.getElementById('pdesc').textContent=d[3];document.title=d[1]+' | 가치부업';
       document.getElementById('ptabs').innerHTML=order.map(k=>`<a href="#${k}"${k===h?' class="on" aria-current="page"':''}>${P[k][1]}</a>`).join('');const pt=document.getElementById('ptabs'),on=pt.querySelector('.on');if(on)pt.scrollLeft=on.offsetLeft-20}
     else document.title='가치부업 팀 소개';
-    document.querySelectorAll('.links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));
+    document.querySelectorAll('.links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));document.querySelectorAll('#mcat a').forEach(x=>{const on=x.getAttribute('href')==='#'+h;x.classList.toggle('on',on);if(on){const m=document.getElementById('mcat');m.scrollLeft=x.offsetLeft-20}});
     const secs=all.filter(el=>el.hasAttribute('data-dot')&&el.classList.contains('show-p'));
     dots.innerHTML=secs.map(s=>`<a href="#${s.id}"></a>`).join('');
     const dl=[...dots.children];
@@ -980,19 +1016,19 @@ document.querySelectorAll('#tiers button').forEach(b=>b.addEventListener('click'
 </script>
 <!-- ═══════════════════════════════════════════════════════════
   가치부업 신청 모듈 (카카오싱크)
-  버튼 → 상담유형 선택 팝업(중복선택) → 완료 팝업(선택유형 안내 + 단톡 이동, 3초 자동이동)
+  버튼 → 카카오 인증 → 신청 데이터 전송 → 같은 창에서 파이업 전자책 제안 페이지로 이동
   랜딩페이지 </body> 바로 위에 통째로 붙여넣으세요.
   · 본문 아무 곳에나 인라인 버튼을 더 두려면 [BUTTON] 블록을 복사
   · 하단 고정 버튼이 필요 없으면 [FIXED] 블록 삭제
   · 카카오 개발자센터 > 플랫폼 > Web 에 랜딩 도메인 등록 필수
 ═══════════════════════════════════════════════════════════ -->
 
-<!-- ══ 폰트: Pretendard (버튼·팝업 전용 / 랜딩 본문 폰트에는 영향 없음) ══ -->
+<!-- ══ 폰트: Pretendard (신청 버튼 전용 / 랜딩 본문 폰트에는 영향 없음) ══ -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 
 <style>
-  /* ---- 버튼·팝업 공통 폰트 ---- */
-  .kakao-cta,#kakaoFixedBtn,#consultModal .consult-card,#consultModal .consult-card *,#successModal .modal-card,#successModal .modal-card *{
+  /* ---- 신청 버튼 폰트 ---- */
+  .kakao-cta,#kakaoFixedBtn{
     font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif !important;
     -webkit-font-smoothing:antialiased;
   }
@@ -1044,176 +1080,26 @@ document.querySelectorAll('#tiers button').forEach(b=>b.addEventListener('click'
     #kakaoFixedBtn{height:60px;font-size:18px}
   }
 
-  /* ---- 팝업 내부 리셋 (랜딩 전역 CSS 간섭 차단) ---- */
-  #consultModal .consult-card *,#successModal .modal-card *{box-sizing:border-box !important;margin:0;padding:0;letter-spacing:-.01em;line-height:1.6}
-  #consultModal .consult-card,#successModal .modal-card{box-sizing:border-box !important}
-  #consultModal .consult-card button,#successModal .modal-card a{appearance:none;-webkit-appearance:none;text-decoration:none !important;height:auto !important;min-height:0 !important;max-height:none !important}
-
-  /* ---- 완료 팝업 ---- */
-  #successModal .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.78);z-index:9998;opacity:0;pointer-events:none;transition:opacity .3s;backdrop-filter:blur(6px)}
-  #successModal .modal-card{
-    position:fixed;top:50%;left:50%;transform:translate(-50%,-50%) scale(.94);
-    background:#fff;color:#16181D;border-radius:24px;padding:48px 36px 40px !important;
-    max-width:480px;width:calc(100% - 32px);max-height:88vh;overflow-y:auto;text-align:center;z-index:9999;
-    opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
-    box-shadow:0 30px 80px rgba(0,0,0,.5);
-    font-family:inherit;line-height:1.6;letter-spacing:-.01em;
-  }
-  #successModal.open .modal-overlay,
-  #successModal.open .modal-card{opacity:1;pointer-events:auto}
-  #successModal.open .modal-card{transform:translate(-50%,-50%) scale(1)}
-  #successModal .check{
-    width:72px;height:72px;border-radius:50%;
-    background:linear-gradient(135deg,#FEE500,#FAD200);
-    display:flex;align-items:center;justify-content:center;
-    margin:0 auto 22px !important;font-size:36px;color:#191919;font-weight:bold;line-height:1 !important;
-  }
-  #successModal h3{font-size:25px;font-weight:800;margin:0 0 14px !important;letter-spacing:-.02em !important;line-height:1.3 !important}
-  #successModal p{font-size:15.5px;color:#6B6B6B;line-height:1.85 !important;word-break:keep-all;margin:0}
-  #successModal .selected-box{margin-top:20px !important;padding:18px 20px !important;background:#F6F4EF;border-radius:14px;text-align:left}
-  #successModal .selected-box .sb-title{font-size:13px;font-weight:800;color:#C9982F;letter-spacing:.04em !important;margin-bottom:10px !important;line-height:1.4 !important}
-  #successModal .selected-box ul{list-style:none !important;margin:0 !important;padding:0 !important;display:flex;flex-direction:column;gap:7px}
-  #successModal .selected-box li{font-size:15px;align-items:flex-start;line-height:1.5 !important;font-weight:700;color:#16181D;display:flex;align-items:center;gap:9px;word-break:keep-all;list-style:none !important;margin:0 !important;padding:0 !important}
-  #successModal .selected-box li::before{content:"✓";flex-shrink:0;width:20px;height:20px;margin-top:1px;border-radius:50%;background:#FEE500;color:#191919;font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center}
-  #successModal .selected-box .sb-call{margin:14px 0 0 !important;padding:14px 0 0 !important;border-top:1px dashed #DDD9CF;font-size:14px;color:#6B6B6B;line-height:1.7 !important;word-break:keep-all;text-align:left}
-  #successModal .selected-box .sb-call b{color:#B45309}
-  #successModal .guide{margin-top:20px !important;font-size:14.5px;color:#6B6B6B;line-height:1.8 !important;word-break:keep-all}
-  #successModal .guide b{color:#B45309}
-  #successModal .openchat-btn{
-    display:flex;align-items:center;justify-content:center;gap:10px;
-    margin-top:24px !important;width:100%;padding:20px 24px !important;border-radius:14px;
-    background:#FEE500;color:#191919;font-size:17px;font-weight:800;
-    text-decoration:none;letter-spacing:-.01em;line-height:1.35 !important;word-break:keep-all;
-    box-shadow:0 10px 30px -10px rgba(254,229,0,.6);
-    transition:transform .2s,background .2s,box-shadow .3s;
-  }
-  #successModal .openchat-btn:hover{transform:translateY(-2px);background:#FFE812;box-shadow:0 16px 40px -10px rgba(254,229,0,.7)}
-  #successModal .openchat-btn .oc-ic{width:22px;height:22px;flex-shrink:0}
-  #successModal .openchat-note{margin-top:14px !important;font-size:13px;color:#8A8A8A;line-height:1.6 !important;word-break:keep-all}
-  #successModal .openchat-note b{color:#B45309;font-size:14px}
-
-  /* ---- 상담유형 선택 팝업 ---- */
-  #consultModal{position:fixed;inset:0;z-index:9997;opacity:0;pointer-events:none;transition:opacity .3s}
-  #consultModal.open{opacity:1;pointer-events:auto}
-  #consultModal .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.8);backdrop-filter:blur(6px)}
-  .consult-card{
-    position:fixed;top:50%;left:50%;transform:translate(-50%,-50%) scale(.94);
-    background:#fff;color:#16181D;border-radius:24px;padding:40px 32px 34px !important;
-    max-width:460px;width:calc(100% - 32px);max-height:88vh;overflow-y:auto;z-index:1;text-align:center;
-    box-shadow:0 30px 80px rgba(0,0,0,.5);transition:transform .3s;
-    font-family:inherit;line-height:1.6;letter-spacing:-.01em;
-  }
-  #consultModal.open .consult-card{transform:translate(-50%,-50%) scale(1)}
-  .consult-card .cc-step{font-size:13px;font-weight:800;color:#C9982F;letter-spacing:.04em !important;margin-bottom:10px !important;line-height:1.4 !important}
-  .consult-card h3{font-size:23px;font-weight:800;margin:0 0 6px !important;letter-spacing:-.02em !important;line-height:1.3 !important;word-break:keep-all}
-  .consult-card .cc-multi{font-size:13.5px;font-weight:700;color:#6B6B6B;margin:0 0 22px !important}
-  #consultModal .consult-opts{display:flex;flex-direction:column;gap:11px !important}
-  #consultModal .consult-opt{
-    display:flex;align-items:center;gap:13px;width:100%;
-    background:#F6F4EF;border:1.5px solid #E4E2DC;border-radius:14px;
-    padding:17px 18px !important;cursor:pointer;font-family:inherit;font-size:16px;font-weight:700;
-    color:#16181D;text-align:left;transition:all .2s;position:relative;
-  }
-  #consultModal .consult-opt:hover{border-color:#E8B84B;background:#fffdf7}
-  #consultModal .consult-opt .co-ic{flex-shrink:0;width:38px;height:38px;border-radius:10px;background:rgba(232,184,75,.14);display:flex;align-items:center;justify-content:center;font-size:19px}
-  #consultModal .consult-opt .co-tx{flex:1;line-height:1.35 !important;word-break:keep-all}
-  #consultModal .consult-opt .co-tx small{display:block;font-size:12px;font-weight:500;color:#6B6B6B;margin-top:2px !important;line-height:1.4 !important}
-  #consultModal .consult-opt .co-chk{
-    flex-shrink:0;width:24px;height:24px;border-radius:7px;border:2px solid #CFCBC2;background:#fff;
-    display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;color:transparent;transition:all .2s;
-  }
-  #consultModal .consult-opt.selected{border-color:#E8B84B;background:#FFF8E1;box-shadow:0 10px 24px -14px rgba(232,184,75,.6)}
-  #consultModal .consult-opt.selected .co-chk{background:#FEE500;border-color:#FEE500;color:#191919}
-  .consult-card .cc-foot{font-size:14px;color:#6B6B6B;margin:20px 0 0 !important;line-height:1.7 !important;word-break:keep-all}
-  #consultModal .consult-submit{
-    margin-top:16px !important;width:100%;padding:18px 24px !important;border:none;border-radius:14px;
-    display:flex;align-items:center;justify-content:center;line-height:1.35 !important;
-    background:#FEE500;color:#191919;font-size:17px;font-weight:800;cursor:pointer;
-    font-family:inherit;letter-spacing:-.01em;transition:transform .2s,background .2s,box-shadow .3s;
-    box-shadow:0 10px 30px -10px rgba(254,229,0,.6);
-  }
-  #consultModal .consult-submit:hover:not(:disabled){transform:translateY(-2px);background:#FFE812}
-  #consultModal .consult-submit:disabled{background:#E4E2DC;color:#9A9892;cursor:not-allowed;box-shadow:none}
-  @media(max-width:560px){
-    .consult-card{padding:34px 22px 28px !important}
-    .consult-card h3{font-size:20px}
-    #consultModal .consult-opt{padding:15px 16px !important;font-size:15px}
-    #consultModal .consult-opt .co-ic{width:34px;height:34px;font-size:17px}
-  }
 </style>
 
 
 <!-- ══ [FIXED] 하단 고정 신청 버튼 ══ -->
 <div id="kakaoFixedWrapper">
-  <button id="kakaoFixedBtn" disabled="">
+  <button type="button" id="kakaoFixedBtn" disabled="">
     <svg viewBox="0 0 24 24" fill="none" style="width:26px;height:26px"><circle cx="12" cy="12" r="10" fill="#191919"></circle><path d="M12 7C9.23858 7 7 8.73519 7 10.8846C7 12.2869 8.01088 13.4737 9.52022 14.0343L9.05493 15.7844C9.01673 15.9215 9.15429 16.0373 9.27918 15.9666L11.3804 14.6797C11.5774 14.7066 11.7823 14.7216 12 14.7216C14.7614 14.7216 17 12.986 17 10.8366C17 8.68718 14.7614 7 12 7Z" fill="#FEE500"></path></svg>
     <span id="kakaoFixedBtnText">카톡으로 신청하기</span>
   </button>
 </div>
 
 
-<!-- ══ 상담유형 선택 팝업 (신청 직후, 완료 팝업 전 / 중복선택) ══ -->
-<div id="consultModal" aria-hidden="true">
-  <div class="modal-overlay"></div>
-  <div class="consult-card" role="dialog" aria-modal="true">
-    <div class="cc-step">잠깐!</div>
-    <h3>원하는 상담 유형을 선택해 주세요</h3>
-    <p class="cc-multi">(중복선택 가능)</p>
-    <div class="consult-opts" id="consultOpts">
-      <button type="button" class="consult-opt" data-type="온라인상담">
-        <span class="co-ic">💻</span>
-        <span class="co-tx">온라인 비대면 미팅<small>매주 수·금요일 오후 3시 / 오후 6시</small></span>
-        <span class="co-chk">✓</span>
-      </button>
-      <button type="button" class="consult-opt" data-type="대면상담">
-        <span class="co-ic">🏢</span>
-        <span class="co-tx">오프라인 대면 미팅<small>서울 2째주 토요일 오후 1시<br>부산 3·4째주 토요일 오전 11시</small></span>
-        <span class="co-chk">✓</span>
-      </button>
-      <button type="button" class="consult-opt" data-type="전화상담">
-        <span class="co-ic">📞</span>
-        <span class="co-tx">전화상담<small>편한 시간으로 조율해 드립니다</small></span>
-        <span class="co-chk">✓</span>
-      </button>
-    </div>
-    <p class="cc-foot">선택하신 유형에 맞게 상담을 준비해 드리겠습니다.</p>
-    <button type="button" class="consult-submit" id="consultSubmit" disabled="">제출하기</button>
-  </div>
-</div>
-
-
-<!-- ══ 신청 완료 팝업 (닫기 없음 — 단톡 버튼 또는 3초 후 자동이동) ══ -->
-<div id="successModal" aria-hidden="true">
-  <div class="modal-overlay"></div>
-  <div class="modal-card" role="dialog" aria-modal="true">
-    <div class="check">✓</div>
-    <h3>신청이 완료되었습니다</h3>
-    <p>선택하신 상담유형은 다음과 같습니다.</p>
-    <div class="selected-box">
-      <div class="sb-title">선택한 상담유형</div>
-      <ul id="selectedTypeList"></ul>
-      <p class="sb-call">일정 확정과 상담 안내를 위해<br><b>빠른 시간 내에 전화드리겠습니다.</b></p>
-    </div>
-    <p class="guide">통신창업 관련 정보를 받을 수 있는<br><b>단톡방</b>으로 이동합니다.</p>
-    <a class="openchat-btn" id="openchatBtn" href="https://open.kakao.com/o/gEXxu2Di">
-      <svg class="oc-ic" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#191919"></circle><path d="M12 7C9.23858 7 7 8.73519 7 10.8846C7 12.2869 8.01088 13.4737 9.52022 14.0343L9.05493 15.7844C9.01673 15.9215 9.15429 16.0373 9.27918 15.9666L11.3804 14.6797C11.5774 14.7066 11.7823 14.7216 12 14.7216C14.7614 14.7216 17 12.986 17 10.8366C17 8.68718 14.7614 7 12 7Z" fill="#FEE500"></path></svg>
-      통신창업 정보 단톡방 입장하기
-    </a>
-    <p class="openchat-note"><b><span id="redirectCount">3</span>초</b> 후 자동으로 이동합니다.</p>
-  </div>
-</div>
-
-
 <!-- ══ 카카오싱크 신청 처리 (리드젠 + 구글시트) ══ -->
 <script>
 (function() {
-    // ===== &#x1f525;수정 가능 영역&#x1f525; =====
+    // ===== 신청 설정 =====
     const GOOGLE_SHEET_URL = 'https://script.google.com/macros/s/AKfycbw-ljqZ2dQpaiAMwbOqQcbpt5Fg8Nm9l9KFFnHc_AuwsO0V3efuGiNh4TQG9QZ-vA9a/exec';
     const USE_GOOGLE_SHEET = true;
     const UTM_SOURCE = '가치창업';                        // ★ 랜딩/광고별로 변경
-    const RESULT_URL = 'https://open.kakao.com/o/gEXxu2Di';     // ★ 단톡방 링크 (임시: 통신창업 단톡 → 가치부업 단톡으로 교체 예정 / 완료 팝업 버튼 href도 같이 변경)
-    const REDIRECT_SECONDS = 3;                                // 완료 팝업 후 자동이동까지 초
-    const COMPLETE_PAGE_URL = 'https://leadgeny.kr/lpo.php?seq=4d7a6b794e6a6778';   // ★ 완료페이지 주소 입력 → 로그인 직후 완료페이지로 이동 (비워두면 기존처럼 랜딩 안 팝업 사용)
+    const COMPLETE_PAGE_URL = 'https://leadgeny.kr/i/FIT';   // 파이업 전자책 제안 페이지 공개 주소
 
     // ===== 리드젠 저장소 설정 - 필요한 것만 활성화하세요! =====
     const LEADGEN_CONFIGS = [
@@ -1298,7 +1184,7 @@ document.querySelectorAll('#tiers button').forEach(b=>b.addEventListener('click'
             fd.append('em', u.email);
             fd.append('v_birth', String(u.id));
             fd.append('etc', consultType||'');
-            fd.append('result_url', RESULT_URL);
+            fd.append('result_url', COMPLETE_PAGE_URL);
             fetch('https://leadgeny.kr/check/', { method:'POST', body:fd, keepalive:true })   // 페이지 이동 중에도 전송 유지
               .catch(e => console.error('리드젠 오류 (그룹 '+(i+1)+'):', e));
         });
@@ -1317,7 +1203,6 @@ document.querySelectorAll('#tiers button').forEach(b=>b.addEventListener('click'
             else { isProcessing=false; restoreButtons(); }
         }
     }
-    let pendingUser = null;
     async function processAfterLogin(){
         try {
             const r = await Kakao.API.request({ url:'/v2/user/me' });
@@ -1328,96 +1213,20 @@ document.querySelectorAll('#tiers button').forEach(b=>b.addEventListener('click'
                 email: r.kakao_account?.email || ''
             };
             if (u.phone.startsWith('+82 ')) u.phone = '0' + u.phone.substring(4);
-            // 1차 전송: 로그인 즉시 리드 확보 (상담유형 빈 값)
+            // 상담 유형은 비워 두고 기존 저장소에 신청 정보를 전송합니다.
             saveToGoogleSheet(u, '');
             sendToLeadgen(u, '');
-            // 완료페이지가 지정되어 있으면 카톡ID만 붙여서 이동 (이름·전화번호는 주소에 넣지 않음)
-            if (COMPLETE_PAGE_URL) {
-                normalBtns.forEach(b => { const t=b.querySelector('.kakao-btn-text'); if(t)t.textContent='이동중...'; });
-                if (fixedBtnText) fixedBtnText.textContent = '이동중...';
-                const sep = COMPLETE_PAGE_URL.includes('?') ? '&' : '?';
-                setTimeout(() => {
-                    window.location.href = COMPLETE_PAGE_URL + sep + 'kid=' + encodeURIComponent(String(u.id));
-                }, 700);
-                return;
-            }
-            pendingUser = u;
-            openConsultModal();
+
+            normalBtns.forEach(button => {
+                const label = button.querySelector('.kakao-btn-text');
+                if (label) label.textContent = '이동중...';
+            });
+            if (fixedBtnText) fixedBtnText.textContent = '이동중...';
+            window.location.assign(COMPLETE_PAGE_URL);
         } catch(e){
             console.error('처리 오류:',e);
             isProcessing = false; restoreButtons();
         }
-    }
-
-    // ===== 상담유형 선택 팝업 (중복선택) =====
-    const consultModal = document.getElementById('consultModal');
-    const consultOpts = document.querySelectorAll('#consultOpts .consult-opt');
-    const consultSubmit = document.getElementById('consultSubmit');
-
-    function openConsultModal(){
-        consultOpts.forEach(b => b.classList.remove('selected'));
-        consultSubmit.disabled = true;
-        consultSubmit.textContent = '제출하기';
-        consultModal.classList.add('open');
-        consultModal.setAttribute('aria-hidden','false');
-        document.body.style.overflow='hidden';
-        const w=document.getElementById('kakaoFixedWrapper'); if(w) w.style.display='none';
-    }
-    function closeConsultModal(){
-        consultModal.classList.remove('open');
-        consultModal.setAttribute('aria-hidden','true');
-    }
-    function getSelectedTypes(){
-        return Array.from(consultOpts).filter(b => b.classList.contains('selected')).map(b => b.dataset.type);
-    }
-    consultOpts.forEach(btn => {
-        btn.addEventListener('click', () => {
-            btn.classList.toggle('selected');
-            consultSubmit.disabled = getSelectedTypes().length === 0;
-        });
-    });
-    // 제출 → 상담유형 2차 전송(갱신) → 완료 팝업
-    consultSubmit.addEventListener('click', () => {
-        if (!pendingUser) return;
-        const types = getSelectedTypes();
-        if (!types.length) return;
-        const consultType = types.join(', ');
-        consultSubmit.disabled = true;
-        consultSubmit.textContent = '제출중...';
-        saveToGoogleSheet(pendingUser, consultType);  // 구글에만 전송
-        pendingUser = null;
-        setTimeout(() => {
-            closeConsultModal();
-            openSuccessModal(types);
-        }, 350);
-    });
-
-    // ===== 완료 팝업 (선택유형 표시 + 3초 후 자동이동) =====
-    const successModal = document.getElementById('successModal');
-    const typeLabels = { '온라인상담':'온라인 비대면 미팅 (매주 수·금 오후 3시 / 6시)', '대면상담':'오프라인 대면 미팅 (서울 2째주 토 오후 1시 / 부산 3·4째주 토 오전 11시)', '전화상담':'전화상담 (시간 조율)' };
-
-    function openSuccessModal(types){
-        const list = document.getElementById('selectedTypeList');
-        list.innerHTML = '';
-        (types || []).forEach(t => {
-            const li = document.createElement('li');
-            li.textContent = typeLabels[t] || t;
-            list.appendChild(li);
-        });
-        document.getElementById('openchatBtn').href = RESULT_URL;
-        successModal.classList.add('open');
-        successModal.setAttribute('aria-hidden','false');
-        document.body.style.overflow='hidden';
-        const w=document.getElementById('kakaoFixedWrapper'); if(w) w.style.display='none';
-
-        let n = REDIRECT_SECONDS;
-        const cnt = document.getElementById('redirectCount');
-        cnt.textContent = n;
-        const timer = setInterval(() => {
-            n--;
-            if (n <= 0) { clearInterval(timer); window.location.href = RESULT_URL; return; }
-            cnt.textContent = n;
-        }, 1000);
     }
 
     normalBtns.forEach(b => b.addEventListener('click', handleKakaoLogin));
